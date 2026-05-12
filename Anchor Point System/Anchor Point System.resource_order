@@ -1,0 +1,21 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Anchor System","order":14,"path":"folders/Anchor System.yy",},
+    {"name":"Rogue","order":3,"path":"folders/Rogue.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"objExample","order":7,"path":"objects/objExample/objExample.yy",},
+    {"name":"objPixelParticle","order":9,"path":"objects/objPixelParticle/objPixelParticle.yy",},
+    {"name":"Room1","order":1,"path":"rooms/Room1/Room1.yy",},
+    {"name":"AnchorPointSystem","order":2,"path":"scripts/AnchorPointSystem/AnchorPointSystem.yy",},
+    {"name":"approach","order":18,"path":"scripts/approach/approach.yy",},
+    {"name":"draw_line_sprite","order":16,"path":"scripts/draw_line_sprite/draw_line_sprite.yy",},
+    {"name":"SCRATCH","order":19,"path":"scripts/SCRATCH/SCRATCH.yy",},
+    {"name":"sprite_is_on_frame","order":15,"path":"scripts/sprite_is_on_frame/sprite_is_on_frame.yy",},
+    {"name":"anchorRogueRun","order":2,"path":"sequences/anchorRogueRun/anchorRogueRun.yy",},
+    {"name":"spr_grid","order":17,"path":"sprites/spr_grid/spr_grid.yy",},
+    {"name":"sprOrigin","order":1,"path":"sprites/sprOrigin/sprOrigin.yy",},
+    {"name":"sprPixel","order":10,"path":"sprites/sprPixel/sprPixel.yy",},
+    {"name":"sprRogueRun","order":21,"path":"sprites/sprRogueRun/sprRogueRun.yy",},
+  ],
+}

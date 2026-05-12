@@ -1,0 +1,48 @@
+{
+  "$GMProject":"v1",
+  "%Name":"Anchor Point System",
+  "AudioGroups":[
+    {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+  "configs":{
+    "children":[],
+    "name":"Default",
+  },
+  "defaultScriptType":1,
+  "Folders":[
+    {"$GMFolder":"","%Name":"Anchor System","folderPath":"folders/Anchor System.yy","name":"Anchor System","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Rogue","folderPath":"folders/Rogue.yy","name":"Rogue","resourceType":"GMFolder","resourceVersion":"2.0",},
+  ],
+  "ForcedPrefabProjectReferences":[],
+  "IncludedFiles":[],
+  "isEcma":false,
+  "LibraryEmitters":[],
+  "MetaData":{
+    "IDEVersion":"2024.14.4.222",
+  },
+  "name":"Anchor Point System",
+  "resources":[
+    {"id":{"name":"objExample","path":"objects/objExample/objExample.yy",},},
+    {"id":{"name":"objPixelParticle","path":"objects/objPixelParticle/objPixelParticle.yy",},},
+    {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"AnchorPointSystem","path":"scripts/AnchorPointSystem/AnchorPointSystem.yy",},},
+    {"id":{"name":"approach","path":"scripts/approach/approach.yy",},},
+    {"id":{"name":"draw_line_sprite","path":"scripts/draw_line_sprite/draw_line_sprite.yy",},},
+    {"id":{"name":"SCRATCH","path":"scripts/SCRATCH/SCRATCH.yy",},},
+    {"id":{"name":"sprite_is_on_frame","path":"scripts/sprite_is_on_frame/sprite_is_on_frame.yy",},},
+    {"id":{"name":"anchorRogueRun","path":"sequences/anchorRogueRun/anchorRogueRun.yy",},},
+    {"id":{"name":"spr_grid","path":"sprites/spr_grid/spr_grid.yy",},},
+    {"id":{"name":"sprOrigin","path":"sprites/sprOrigin/sprOrigin.yy",},},
+    {"id":{"name":"sprPixel","path":"sprites/sprPixel/sprPixel.yy",},},
+    {"id":{"name":"sprRogueRun","path":"sprites/sprRogueRun/sprRogueRun.yy",},},
+  ],
+  "resourceType":"GMProject",
+  "resourceVersion":"2.0",
+  "RoomOrderNodes":[
+    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+  ],
+  "templateType":null,
+  "TextureGroups":[
+    {"$GMTextureGroup":"","%Name":"Default","autocrop":true,"border":2,"compressFormat":"bz2","customOptions":"","directory":"","groupParent":null,"isScaled":true,"loadType":"default","mipsToGenerate":0,"name":"Default","resourceType":"GMTextureGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+}

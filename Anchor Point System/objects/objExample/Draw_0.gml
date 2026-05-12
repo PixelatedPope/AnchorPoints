@@ -1,6 +1,7 @@
 /// @description 
 anchor_alpha = approach(anchor_alpha, keyboard_check(vk_space) ? 1 : 0, .05);
 
+
 var _bladeBack = anchors.getAnchor(id, "blade", false);
 draw_sprite_ext(sprOrigin, 
 	0, 
@@ -9,8 +10,8 @@ draw_sprite_ext(sprOrigin,
 	_bladeBack.xscale, 
 	_bladeBack.yscale, 
 	_bladeBack.angle, 
-	_bladeFront.color, 
-	_bladeFront.alpha * anchor_alpha);
+	_bladeBack.color, 
+	_bladeBack.alpha * anchor_alpha);
 
 draw_self();
 

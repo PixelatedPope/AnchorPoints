@@ -45,12 +45,12 @@ function AnchorPointSystem(_tag) constructor {
 	
 	static getAnchor = function(_options, _type, _front = true){
 		var _sprite = _options.sprite_index;
-		var _image = _options.image_index;
+		var _image = _options[$ "image_index"] ?? 0;
 		var _x = _options.x;
 		var _y = _options.y;
-		var _xscale = _options.image_xscale;
-		var _yscale = _options.image_yscale;
-		var _angle = _options.image_angle;
+		var _xscale = _options[$ "image_xscale"] ?? 1;
+		var _yscale = _options[$ "image_yscale"] ?? 1;
+		var _angle = _options[$ "image_angle"] ?? 0;
 		
 		
     var _spr = __iLibrary[$ _sprite];
